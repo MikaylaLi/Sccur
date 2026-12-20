@@ -1,5 +1,4 @@
 # Predicting Musical Emotion from Audio Features Using Machine Learning 
-
 # Overview
 This study investigates how musical audio features contribute to classifying perceived emotion. The analysis used the official DEAM dataset from the University of Geneva, which contains 1,802 audio clips with emotion annotations. Of these, 1,744 had complete static annotations and were used for analysis. The dataset measures perceived musical emotion using valence and arousal ratings.
 Audio features included 12 chroma features, 13 Mel-frequency cepstral coefficients (MFCCs), spectral centroid, zero-crossing rate, root mean square (RMS) energy, and beat strength. These features were used to train and compare Logistic Regression, Decision Tree, Random Forest, and Support Vector Machine models for classifying emotional categories derived from the valence-arousal space: sad, calm, happy, and tense.
